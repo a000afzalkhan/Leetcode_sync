@@ -62,6 +62,7 @@
 | [0035-search-insert-position](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0045-jump-game-ii) |
+| [0048-rotate-image](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -113,6 +114,7 @@
 | [0013-roman-to-integer](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0043-multiply-strings) |
+| [0048-rotate-image](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0069-sqrtx) |
@@ -152,6 +154,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0048-rotate-image) |
 | [1572-matrix-diagonal-sum](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/1572-matrix-diagonal-sum) |
 | [4052-cyclically-shift-rows-and-columns](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/4052-cyclically-shift-rows-and-columns) |
 ## Divide and Conquer
