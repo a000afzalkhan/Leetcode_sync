@@ -1,40 +1,24 @@
-import java.util.HashMap;
-
 class Cashier {
-
-    private int n;
-    private int discount;
-    private int customerCount = 0;
-
-    private HashMap<Integer, Integer> priceMap = new HashMap<>();
-
+    HashMap<Integer, Integer> map;
+    int n, discount, count;
     public Cashier(int n, int discount, int[] products, int[] prices) {
-
         this.n = n;
         this.discount = discount;
-
+        this.count = 0;
+        map = new HashMap<>();
         for (int i = 0; i < products.length; i++) {
-            priceMap.put(products[i], prices[i]);
+            map.put(products[i], prices[i]);
         }
     }
-
     public double getBill(int[] product, int[] amount) {
-
-        customerCount++;
-
-        double total = 0;
-
-        for (int i = 0; i < product.length; i++) {
-
-            int price = priceMap.get(product[i]);
-
-            total += (double) price * amount[i];
+        double bill= 0;
+        for(int i = 0; i < product.length; i++) {
+            bill += map.get(product[i]) * amount[i];
         }
-
-        if (customerCount % n == 0) {
-            total = total - (total * discount / 100.0);
+        count++;
+        if(count % n == 0) {
+            bill = bill * (100 - discount) / 100.0;
         }
-
-        return total;
+        return bill;
     }
 }
