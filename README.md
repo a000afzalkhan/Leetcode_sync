@@ -46,6 +46,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/1202-smallest-string-with-swaps) |
 | [1528-shuffle-string](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/1528-shuffle-string) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/1812-determine-color-of-a-chessboard-square) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3884-first-matching-character-from-both-ends](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/3884-first-matching-character-from-both-ends) |
 ## Counting
@@ -157,6 +158,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0020-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0084-largest-rectangle-in-histogram) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Matrix
 |  |
 | ------- |
@@ -257,6 +259,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/3360-stone-removal-game) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [4039-sum-of-decoded-numbers](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/4039-sum-of-decoded-numbers) |
 | [4052-cyclically-shift-rows-and-columns](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/4052-cyclically-shift-rows-and-columns) |
 ## Database
