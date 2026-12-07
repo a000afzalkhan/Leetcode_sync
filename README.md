@@ -46,6 +46,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/1202-smallest-string-with-swaps) |
 | [1528-shuffle-string](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/1528-shuffle-string) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/1812-determine-color-of-a-chessboard-square) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3884-first-matching-character-from-both-ends](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/3884-first-matching-character-from-both-ends) |
@@ -149,6 +150,7 @@
 | [0070-climbing-stairs](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0118-pascals-triangle) |
 | [1223-dice-roll-simulation](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/1223-dice-roll-simulation) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Memoization
 |  |
 | ------- |
@@ -304,6 +306,7 @@
 | [0045-jump-game-ii](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0045-jump-game-ii) |
 | [0561-array-partition](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0561-array-partition) |
 | [1382-balance-a-binary-search-tree](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/1382-balance-a-binary-search-tree) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/3723-maximize-sum-of-squares-of-digits) |
 ## Counting Sort
 |  |
