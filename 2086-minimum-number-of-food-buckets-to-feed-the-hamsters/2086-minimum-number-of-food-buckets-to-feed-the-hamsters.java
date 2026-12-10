@@ -1,44 +1,26 @@
-
 class Solution {
     public int minimumBuckets(String hamsters) {
+        int n = hamsters.length();
+        int ans = 0;
 
-        char[] arr = hamsters.toCharArray();
+        for (int i = 0; i < n; ++i) {
+            if (hamsters.charAt(i) == 'H') {
 
-        int count = 0;
+                if (i + 1 < n && hamsters.charAt(i + 1) == '.') {
+                    ++ans;
 
-        for (int i = 0; i < arr.length; i++) {
-
-            // Agar current position hamster hai
-            if (arr[i] == 'H') {
-
-                // Left mein bucket already hai
-                if (i > 0 && arr[i - 1] == 'B') {
-                    continue;
-                }
-
-                // Right mein bucket rakh sakte hain
-                if (i + 1 < arr.length && arr[i + 1] == '.') {
-
-                    arr[i + 1] = 'B';
-                    count++;
-
-                }
-
-                // Left mein bucket rakh sakte hain
-                else if (i > 0 && arr[i - 1] == '.') {
-
-                    arr[i - 1] = 'B';
-                    count++;
-
-                }
-
-                // Bucket rakhne ki jagah nahi hai
+                    // Skip the next two positions.
+                    i += 2;
+                } 
+                else if (i - 1 >= 0 && hamsters.charAt(i - 1) == '.') {
+                    ++ans;
+                } 
                 else {
                     return -1;
                 }
             }
         }
 
-        return count;
+        return ans;
     }
 }
