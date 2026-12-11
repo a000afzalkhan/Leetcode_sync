@@ -1,22 +1,36 @@
 class Solution {
     public int minimumAverageDifference(int[] nums) {
-        long total=0,left=0;
-        long min = Long.MAX_VALUE;
-        int ans=0;
-        for(int x: nums){
-            total+=x;
+        if (nums.length == 0 || nums.length == 1) {
+            return 0;
         }
-        for(int i=0;i<nums.length;i++){
-            left+=nums[i];
-            long right = total-left;
-            long a = left/(i+1);
-            long b = (i==nums.length-1)?0:right/(nums.length-i-1);
-            long diff = Math.abs(a-b);
-            if(diff<min){
-                min=diff;
-                ans=i;
+
+        long[] prefixSums = new long[nums.length];
+        long[] suffixSums = new long[nums.length];
+        long[] differences = new long[nums.length];
+
+        prefixSums[0] = nums[0];
+        suffixSums[nums.length - 1] = nums[nums.length - 1];
+        
+        for (int i = 1; i < nums.length; i++) {
+            prefixSums[i] = nums[i] + prefixSums[i - 1];
+        }
+
+        for (int i = nums.length - 2; i >= 0; i--) {
+            suffixSums[i] = nums[i] + suffixSums[i + 1];
+        }
+
+        for (int i = 0; i < nums.length - 1; i ++) {
+            differences[i] = Math.abs(prefixSums[i] / (i + 1) - suffixSums[i + 1] / (nums.length - i - 1));
+        }
+
+        differences[nums.length - 1] = Math.abs(prefixSums[nums.length - 1] / (nums.length));
+
+        int min = 0;
+        for (int i = 1; i < nums.length; i++) {
+            if (differences[i] < differences[min]) {
+                min = i;
             }
         }
-        return ans;
+        return min;
     }
 }
