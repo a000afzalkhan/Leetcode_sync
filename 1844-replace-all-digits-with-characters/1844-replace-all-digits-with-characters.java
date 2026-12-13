@@ -1,14 +1,15 @@
 class Solution {
     public String replaceDigits(String s) {
 
-        char[] arr = s.toCharArray();
+        char[] ch = s.toCharArray();
 
-        for (int i = 1; i < arr.length; i += 2) {
+        for (int i = 1; i < ch.length; i += 2) {
 
-            arr[i] = (char)(arr[i - 1] + (arr[i] - '0'));
+            int shift = ch[i] - '0';
 
+            ch[i] = (char)(ch[i - 1] + shift);
         }
 
-        return new String(arr);
+        return new String(ch);
     }
 }
