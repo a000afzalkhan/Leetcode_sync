@@ -97,6 +97,7 @@
 | [1572-matrix-diagonal-sum](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/1572-matrix-diagonal-sum) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/2206-divide-array-into-equal-pairs) |
 | [2256-minimum-average-difference](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/2256-minimum-average-difference) |
@@ -168,6 +169,7 @@
 | ------- |
 | [0048-rotate-image](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0048-rotate-image) |
 | [1572-matrix-diagonal-sum](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/1572-matrix-diagonal-sum) |
+| [1992-find-all-groups-of-farmland](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/1992-find-all-groups-of-farmland) |
 | [4052-cyclically-shift-rows-and-columns](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/4052-cyclically-shift-rows-and-columns) |
 ## Divide and Conquer
 |  |
@@ -355,6 +357,7 @@
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/1202-smallest-string-with-swaps) |
 | [1382-balance-a-binary-search-tree](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/1382-balance-a-binary-search-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -439,6 +442,7 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/1202-smallest-string-with-swaps) |
+| [1992-find-all-groups-of-farmland](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
 |  |
 | ------- |
