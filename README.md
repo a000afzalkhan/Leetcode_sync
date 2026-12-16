@@ -108,6 +108,7 @@
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/3886-sum-of-sortable-integers) |
@@ -154,6 +155,7 @@
 | [0118-pascals-triangle](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0118-pascals-triangle) |
 | [1223-dice-roll-simulation](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/1223-dice-roll-simulation) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Memoization
 |  |
 | ------- |
