@@ -68,6 +68,7 @@
 | [0031-next-permutation](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0035-search-insert-position) |
+| [0039-combination-sum](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0048-rotate-image) |
@@ -451,4 +452,8 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/1202-smallest-string-with-swaps) |
+## Backtracking
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0039-combination-sum) |
 <!---LeetCode Topics End-->
