@@ -101,6 +101,7 @@
 | [1979-find-greatest-common-divisor-of-array](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/2104-sum-of-subarray-ranges) |
 | [2206-divide-array-into-equal-pairs](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/2206-divide-array-into-equal-pairs) |
 | [2256-minimum-average-difference](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/2256-minimum-average-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -167,6 +168,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0020-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0084-largest-rectangle-in-histogram) |
+| [2104-sum-of-subarray-ranges](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Matrix
 |  |
@@ -310,6 +312,7 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/0084-largest-rectangle-in-histogram) |
+| [2104-sum-of-subarray-ranges](https://github.com/a000afzalkhan/Leetcode_sync/tree/master/2104-sum-of-subarray-ranges) |
 ## Greedy
 |  |
 | ------- |
